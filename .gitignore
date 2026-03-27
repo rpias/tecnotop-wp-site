@@ -1,0 +1,49 @@
+# WordPress core (público, no necesita versionarse)
+/wp-admin/
+/wp-includes/
+/index.php
+/license.txt
+/readme.html
+/wp-activate.php
+/wp-blog-header.php
+/wp-comments-post.php
+/wp-config-sample.php
+/wp-cron.php
+/wp-links-opml.php
+/wp-load.php
+/wp-login.php
+/wp-mail.php
+/wp-settings.php
+/wp-signup.php
+/wp-trackback.php
+/xmlrpc.php
+/default.php
+
+# Credenciales - NUNCA en git
+/wp-config.php
+
+# Uploads (media - demasiado pesado)
+/wp-content/uploads/
+
+# Caches y archivos generados
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+*.log
+error_log
+
+# Backups y comprimidos
+*.wpress
+*.zip
+*.tar.gz
+/output.tar.gz
+/public_html.zip
+
+# LiteSpeed cache
+/wp-content/litespeed/
+
+# Plugin caches/generated
+/wp-content/plugins/elementor/assets/css/
+/wp-content/plugins/*/node_modules/

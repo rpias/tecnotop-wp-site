@@ -1,0 +1,1 @@
+import{Host,h}from"@stencil/core";export class ScProse{render(){return h(Host,{key:"53571a2e341d51bcbceaf1ce6186a1ade068aa1b"},h("slot",{key:"fedb9856031976f3947b7a86ed447f5dfe61ce3d"}))}static get is(){return"sc-prose"}static get encapsulation(){return"shadow"}static get originalStyleUrls(){return{$:["sc-prose.css"]}}static get styleUrls(){return{$:["sc-prose.css"]}}}

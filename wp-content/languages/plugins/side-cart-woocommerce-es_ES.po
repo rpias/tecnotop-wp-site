@@ -1,0 +1,79 @@
+# Translation of Plugins - Side Cart Woocommerce | Woocommerce Cart - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Side Cart Woocommerce | Woocommerce Cart - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-02-10 13:54:50+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Side Cart Woocommerce | Woocommerce Cart - Stable (latest release)\n"
+
+#: includes/class-xoo-wsc-frontend.php:118
+msgid "Please enter promo code"
+msgstr "Por favor, introduce el código de promoción"
+
+#: includes/class-xoo-wsc-frontend.php:117
+msgid "Please use checkout form to calculate shipping"
+msgstr "Por favor, usa el formulario de pago para calcular el envío"
+
+#: includes/class-xoo-wsc-frontend.php:116
+msgid "Quantity can only be purchased in multiple of %s%"
+msgstr "Solo se pueden comprar cantidades en múltiplos de %s%"
+
+#: includes/class-xoo-wsc-frontend.php:115
+msgid "Only %s% in stock"
+msgstr "Solo %s% en existencias"
+
+#: includes/class-xoo-wsc-cart.php:157
+msgid "Item updated"
+msgstr "Artículo actualizado"
+
+#: includes/class-xoo-wsc-cart.php:153
+msgid "Undo?"
+msgstr "¿Deshacer?"
+
+#: includes/class-xoo-wsc-cart.php:151
+msgid "Item removed"
+msgstr "Artículo eliminado"
+
+#: admin/templates/preview/xoo-wsc-product-preview.php:62
+#: templates/global/body/product.php:89
+msgid "Price: "
+msgstr "Precio: "
+
+#: templates/xoo-wsc-body.php:30
+msgid "Empty Cart"
+msgstr "Vaciar el carrito"
+
+#. Description of the plugin
+#: xoo-wsc-main.php
+msgid "Manage your cart from just a click away"
+msgstr "La gestión de tu carrito a solo un clic"
+
+#. Plugin URI of the plugin
+#: xoo-wsc-main.php
+msgid "http://xootix.com/side-cart-woocommerce"
+msgstr "http://xootix.com/side-cart-woocommerce"
+
+#. Plugin Name of the plugin
+#: xoo-wsc-main.php
+msgid "Side Cart WooCommerce"
+msgstr "Side Cart WooCommerce"
+
+#: admin/templates/preview/xoo-wsc-product-preview.php:57
+#: templates/global/body/product.php:84
+msgid "Qty:"
+msgstr "Cantidad:"
+
+#. Author of the plugin
+#: xoo-wsc-main.php
+msgid "XootiX"
+msgstr "XootiX"
+
+#. Author URI of the plugin
+#: xoo-wsc-main.php
+msgid "http://xootix.com"
+msgstr "https://xootix.com"
